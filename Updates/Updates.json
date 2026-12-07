@@ -4,12 +4,12 @@
   "version": "1.0",
   "updates": [
     {
-      "update_id": 1,
+      "update_id": 2,
       "enabled": true,
       "release_id": "20261001",
       "special": "true",
       "description": {
-        "title": "Aggiornamento ID 1",
+        "title": "Aggiornamento ID 2",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "type": "STANDARD",
@@ -21,16 +21,16 @@
         "customers": ["ALL"]
       },
       "download": {
-        "folder": "20261001_1",
+        "folder": "20261001_2",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261001_1",
+        "gd2_config": "/home/c40/Scaricati/20261001_2",
         "deploy_mode": "replace",
         "extra_copies": []
       },
       "date": "2026-11-26"
     },
     {
-      "update_id": 2,
+      "update_id": 12,
       "enabled": true,
       "release_id": "20261029",
       "special": "true",
