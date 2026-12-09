@@ -1,6 +1,7 @@
 
 {
   "title": "DB_UPDATES",
+  "cod.ISO SGQ":"E121SW01, REL.0",
   "version": "1.0",
   "updates": [
     {
@@ -12,13 +13,15 @@
         "title": "Aggiornamento ID 2",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
+        "display_message_fr": "bla bla",
         "type": "STANDARD",
         "author": "CT"
       },
       "target": {
         "serial_numbers": ["ALL"],
         "APE_models": ["ALL"],
-        "customers": ["ALL"]
+        "customers": ["ALL"],
+        "manufacturer": "CQsrl"
       },
       "download": {
         "folder": "20261001_2",
@@ -30,34 +33,37 @@
       "date": "2026-11-26"
     },
     {
-      "update_id": 12,
+      "update_id": 102,
       "enabled": true,
       "release_id": "20261029",
       "special": "true",
       "description": {
         "title": "Aggiornamento ID 2",
         "display_message": "Aggiornamento disponibile.",
+        "display_message_en": "New update",
+        "display_message_fr": "bla bla",
         "type": "STANDARD",
         "author": "CT"
       },
       "target": {
         "serial_numbers": ["ALL"],
         "APE_models": ["ALL"],
-        "customers": ["ALL"]
+        "customers": ["ALL"],
+        "manufacturer": "BeautyTeq"
       },
       "download": {
         "folder": "20261029_2",
         "reboot_required": true,
-        "gd2_config": "/home/ike/Project_scaricato",
+        "gd2_config": "/home/c40/Scaricati/20261001_2",
         "deploy_mode": "replace",
         "extra_copies": []
       },
       "date": "2026-11-05"
     },
     {
-      "update_id": 3,
+      "update_id": 1,
       "enabled": true,
-      "release_id": "20261029",
+      "release_id": "20261001",
       "special": "true",
       "description": {
         "title": "Aggiornamento ID 3",
@@ -68,93 +74,17 @@
       "target": {
         "serial_numbers": ["MY26001"],
         "APE_models": ["ALL"],
-        "customers": ["ALL"]
+        "customers": ["ALL"],
+        "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261029_3",
+        "folder": "20261001_1",
         "reboot_required": true,
-        "gd2_config": "/home/ike/Project_scaricato",
+        "gd2_config": "/home/c40/Scaricati/20261001_1",
         "deploy_mode": "replace",
         "extra_copies": []
       },
       "date": "2026-11-05"
-    },
-    {
-      "update_id": 4,
-      "enabled": true,
-      "release_id": "20261029",
-      "special": "true",
-      "description": {
-        "title": "Aggiornamento ID 4",
-        "display_message": "Aggiornamento disponibile.",
-        "display_message_en": "New update",
-        "type": "STANDARD",
-        "author": "CT"
-      },
-      "target": {
-        "serial_numbers": ["MY26001"],
-        "APE_models": ["ALL"],
-        "customers": ["ALL"]
-      },
-      "download": {
-        "folder": "20261029_4",
-        "reboot_required": true,
-        "gd2_config": "/home/ike/Project_scaricato",
-        "deploy_mode": "replace",
-        "extra_copies": []
-      },
-      "date": "2026-11-05"
-    },
-    {
-      "update_id": 5,
-      "enabled": false,
-      "release_id": "20261029",
-      "special": "true",
-      "description": {
-        "title": "Aggiornamento ID 5 disabilitato",
-        "display_message": "Aggiornamento non disponibile.",
-        "display_message_en": "New update",
-        "type": "STANDARD",
-        "author": "CT"
-      },
-      "target": {
-        "serial_numbers": ["ALL"],
-        "APE_models": ["ALL"],
-        "customers": ["ALL"]
-      },
-      "download": {
-        "folder": "20261029_5",
-        "reboot_required": true,
-        "gd2_config": "/home/ike/Project_scaricato",
-        "deploy_mode": "replace",
-        "extra_copies": []
-      },
-      "date": "2026-11-05"
-    },
-    {
-      "update_id": 6,
-      "enabled": true,
-      "release_id": "20261020",
-      "special": "true",
-      "description": {
-        "title": "Aggiornamento release precedente",
-        "display_message": "Aggiornamento disponibile.",
-        "type": "STANDARD",
-        "author": "CT"
-      },
-      "target": {
-        "serial_numbers": ["ALL"],
-        "APE_models": ["ALL"],
-        "customers": ["ALL"]
-      },
-      "download": {
-        "folder": "20261020_6",
-        "reboot_required": true,
-        "gd2_config": "/home/ike/Project_scaricato",
-        "deploy_mode": "replace",
-        "extra_copies": []
-      },
-      "date": "2026-11-05"
-    }
+    }    
   ]
 }
