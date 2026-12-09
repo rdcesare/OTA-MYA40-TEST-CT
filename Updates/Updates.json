@@ -28,7 +28,9 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261001_2",
         "deploy_mode": "replace",
-        "extra_copies": []
+        "extra_copies": [],
+        "cod_controllo": "draftCT",
+        "deploy_instruction": "by CT"
       },
       "date": "2026-11-26"
     },
@@ -56,7 +58,9 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261001_2",
         "deploy_mode": "replace",
-        "extra_copies": []
+        "extra_copies": [],
+        "cod_controllo": "draftCT",
+        "deploy_instruction": "by CT"
       },
       "date": "2026-11-05"
     },
@@ -82,7 +86,9 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261001_1",
         "deploy_mode": "replace",
-        "extra_copies": []
+        "extra_copies": [],
+        "cod_controllo": "draftCT",
+        "deploy_instruction": "by CT"
       },
       "date": "2026-11-05"
     }    
