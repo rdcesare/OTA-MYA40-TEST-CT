@@ -30,9 +30,9 @@
         "deploy_mode": "replace",
         "extra_copies": [],
         "cod_controllo": "draftCT",
-        "deploy_instruction": "by CT"
+        "deploy_instruction": "CT"
       },
-      "date": "2026-11-26"
+      "date": "2026-12-10"
     },
     {
       "update_id": 102,
