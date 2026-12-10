@@ -35,7 +35,8 @@
           },
           {
               "source": "libRBShellARM64.so",
-              "destination": "/home/c40/Video/MYA8 Libs/libRBShellARM64.so"
+              "destination": "/home/c40/Video/MYA8 Libs/libRBShellARM64.so",
+              "sudo":"true"
           }],
         "deploy_instruction": "GIT"
       },
