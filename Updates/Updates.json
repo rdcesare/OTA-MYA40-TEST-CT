@@ -28,9 +28,16 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261001_2",
         "deploy_mode": "replace",
-        "extra_copies": [],
-        "cod_controllo": "draftCT",
-        "deploy_instruction": "CT"
+        "extra_copies": [
+          {
+             "source": "MYA8",
+              "destination": "/home/c40/Video/MYA8"
+          },
+          {
+              "source": "libRBShellARM64.so",
+              "destination": "/home/c40/Video/MYA8 Libs/libRBShellARM64.so"
+          }],
+        "deploy_instruction": "GIT"
       },
       "date": "2026-12-10"
     },
