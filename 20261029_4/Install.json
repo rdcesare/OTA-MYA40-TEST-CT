@@ -11,10 +11,6 @@
     {
       "source": "B_HOME.png",
       "destination": "/home/c40/Video/MYA8 Resources"
-    },
-    {
-      "source": "TEST",
-      "destination": "/home/c40/Desktop/TEST"
     }
     ]
   }
