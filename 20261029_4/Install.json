@@ -1,0 +1,20 @@
+{
+  "install": [
+    {
+      "source": "MYA8",
+      "destination": "/home/c40/Video"
+    },
+    {
+      "source": "libRBShellARM64.so",
+      "destination": "/home/c40/Video/MYA8 Libs"
+    },
+    {
+      "source": "B_HOME.png",
+      "destination": "/home/c40/Video/MYA8 Resources"
+    },
+    {
+      "source": "PROVA/",
+      "destination": "/home/c40/Desktop/TEST"
+    }
+    ]
+  }
