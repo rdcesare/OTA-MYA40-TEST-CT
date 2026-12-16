@@ -55,18 +55,22 @@
         "serial_numbers": ["ALL"],
         "APE_models": ["ALL"],
         "customers": ["ALL"],
-        "manufacturer": "BeautyTeq"
+        "manufacturer": "CQSRL"
       },
       "download": {
         "folder": "20261029_2",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261001_2",
+        "gd2_config": "/home/c40/Scaricati/20261029_2",
         "deploy_mode": "replace",
-        "extra_copies": [],
-        "cod_controllo": "draftCT",
-        "deploy_instruction": "by CT"
+        "extra_copies": [
+          {
+            "source": "MYA8",
+            "destination": "/home/c40/Video/MYA8"
+          }
+          ],
+        "deploy_instruction": "GIT"
       },
-      "date": "2026-11-05"
+      "date": "2026-12-16"
     },
     {
       "update_id": 1,
