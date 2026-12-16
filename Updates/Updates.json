@@ -24,9 +24,9 @@
         "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261001_4",
+        "folder": "20261029_4",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261001_4",
+        "gd2_config": "/home/c40/Scaricati/20261029_4",
         "deploy_mode": "replace",
         "extra_copies": [
          ],
