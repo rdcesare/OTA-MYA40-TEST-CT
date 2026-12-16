@@ -31,23 +31,27 @@
         "extra_copies": [
           {
             "source": "MYA8",
-            "destination": "/home/c40/Video/MYA8",
-
+            "destination": "/home/c40/Video/MYA8"
+          },
+          {
             "source": "N_UPDATES1.png",
-            "destination": "/home/c40/Video/MYA8 Resources",
-            
+            "destination": "/home/c40/Video/MYA8 Resources"
+          },
+          {
             "source": "N_UPDATES4.png",
-            "destination": "/home/c40/Video/MYA8 Resources",
-            
+            "destination": "/home/c40/Video/MYA8 Resources"
+          },
+          {
             "source": "N_UPDATES5.png",
             "destination": "/home/c40/Video/MYA8 Resources"
-          }],
+          }
+          ],
         "deploy_instruction": "GIT"
       },
       "date": "2026-12-10"
     },
     {
-      "update_id": 102,
+      "update_id": 2,
       "enabled": true,
       "release_id": "20261029",
       "special": "true",
