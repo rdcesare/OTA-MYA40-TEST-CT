@@ -5,12 +5,12 @@
   "version": "1.0",
   "updates": [
     {
-      "update_id": 2,
+      "update_id": 4,
       "enabled": true,
-      "release_id": "20261001",
+      "release_id": "20261029",
       "special": "true",
       "description": {
-        "title": "Aggiornamento ID 2",
+        "title": "Aggiornamento ID 4",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "display_message_fr": "bla bla",
@@ -24,19 +24,15 @@
         "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261001_2",
+        "folder": "20261001_4",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261001_2",
+        "gd2_config": "/home/c40/Scaricati/20261001_4",
         "deploy_mode": "replace",
         "extra_copies": [
-          {
-            "source": "MYA8",
-            "destination": "/home/c40/Video/MYA8"
-          }
-          ],
-        "deploy_instruction": "GIT"
+         ],
+        "deploy_instruction": "CT"
       },
-      "date": "2026-12-10"
+      "date": "2026-12-15"
     },
     {
       "update_id": 3,
