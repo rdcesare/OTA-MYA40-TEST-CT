@@ -30,8 +30,17 @@
         "deploy_mode": "replace",
         "extra_copies": [
           {
-             "source": "MYA8",
-              "destination": "/home/c40/Video/MYA8"
+            "source": "MYA8",
+            "destination": "/home/c40/Video/MYA8",
+
+            "source": "N_UPDATES1.png",
+            "destination": "/home/c40/Video/MYA8 Resources",
+            
+            "source": "N_UPDATES4.png",
+            "destination": "/home/c40/Video/MYA8 Resources",
+            
+            "source": "N_UPDATES5.png",
+            "destination": "/home/c40/Video/MYA8 Resources"
           }],
         "deploy_instruction": "GIT"
       },
