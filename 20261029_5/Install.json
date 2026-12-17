@@ -1,0 +1,8 @@
+{
+  "install": [
+    {
+      "source": "TEST",
+      "destination": "/home/c40/Desktop/TEST"
+    }
+  ]
+}
