@@ -2,7 +2,7 @@
   "install": [
     {
       "source": "TEST",
-      "destination": "/home/c40/Documenti"
+      "destination": "/home/c40/Documenti/TEST"
     }
-    ]
-  }
+  ]
+}
