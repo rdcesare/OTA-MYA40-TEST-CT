@@ -107,6 +107,44 @@
         "deploy_instruction": "by CT"
       },
       "date": "2026-11-05"
-    }    
+    } ,
+    {
+      "update_id": 5,
+      "enabled": true,
+      "release_id": "20261029",
+      "special": "true",
+      "description": {
+        "title": "Aggiornamento ID 5",
+        "display_message": "Aggiornamento disponibile.",
+        "display_message_en": "New update",
+        "display_message_fr": "bla bla",
+        "type": "STANDARD",
+        "author": "CT"
+      },
+      "target": {
+        "serial_numbers": ["ALL"],
+        "APE_models": ["ALL"],
+        "customers": ["ALL"],
+        "manufacturer": "CQsrl"
+      },
+      "download": {
+        "folder": "20261029_5",
+        "reboot_required": true,
+        "gd2_config": "/home/c40/Scaricati/20261029_5",
+        "deploy_mode": "replace",
+        "extra_copies": [
+        {
+        "source": "libRBShellARM64.so",
+        "destination": "/home/c40/Video/MYA8 Libs"
+        },
+        {
+        "source": "B_HOME.png",
+        "destination": "/home/c40/Video/MYA8 Resources"
+        }
+        ],
+        "deploy_instruction": "GIT"
+       },
+      "date": "2026-12-17"
+    }
   ]
 }
