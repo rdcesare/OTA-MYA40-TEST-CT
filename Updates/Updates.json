@@ -133,16 +133,16 @@
         "gd2_config": "/home/c40/Scaricati/20261029_5",
         "deploy_mode": "replace",
         "extra_copies": [
-        {
-        "source": "libRBShellARM64.so",
-        "destination": "/home/c40/Video/MYA8 Libs"
-        },
-        {
+         {
         "source": "B_HOME.png",
         "destination": "/home/c40/Video/MYA8 Resources"
-        }
+          }, 
+          {
+            "source": "MYA8",
+            "destination": "/home/c40/Video/MYA8"
+          }
         ],
-        "deploy_instruction": "GIT"
+        "deploy_instruction": "MIX"
        },
       "date": "2026-12-17"
     }
