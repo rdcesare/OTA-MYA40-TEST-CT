@@ -19,7 +19,7 @@
         "author": "CT"
       },
       "target": {
-        "serial_numbers": ["ALL"],
+        "serial_numbers": ["L3N26001"],
         "APE_models": ["ALL"],
         "customers": ["ALL"],
         "manufacturer": "CQsrl"
