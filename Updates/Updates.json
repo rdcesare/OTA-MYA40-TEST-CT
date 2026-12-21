@@ -5,12 +5,13 @@
   "version": "1.0",
   "updates": [
     {
-      "update_id": 4,
+      "update_id": 3,
       "enabled": true,
       "release_id": "20261029",
-      "special": "true",
+      "update_id_required": "true",
+      "special": false,
       "description": {
-        "title": "Aggiornamento ID 4",
+        "title": "Aggiornamento ID 3",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "display_message_fr": "bla bla",
@@ -24,9 +25,9 @@
         "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261029_4",
+        "folder": "20261029_3",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261029_4",
+        "gd2_config": "/home/c40/Scaricati/20261029_3",
         "deploy_mode": "replace",
         "extra_copies": [
         {
@@ -47,12 +48,13 @@
       "date": "2026-12-15"
     },
     {
-      "update_id": 3,
+      "update_id": 4,
       "enabled": true,
       "release_id": "20261029",
-      "special": "true",
+      "special": false,
+      "update_id_required": true,
       "description": {
-        "title": "Aggiornamento ID 3",
+        "title": "Aggiornamento ID 4",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "display_message_fr": "bla bla",
@@ -66,9 +68,9 @@
         "manufacturer": "CQSRL"
       },
       "download": {
-        "folder": "20261029_3",
+        "folder": "20261029_4",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261029_3",
+        "gd2_config": "/home/c40/Scaricati/20261029_4",
         "deploy_mode": "replace",
         "extra_copies": [
           {
