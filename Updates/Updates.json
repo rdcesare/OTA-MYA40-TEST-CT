@@ -5,11 +5,11 @@
   "version": "1.0",
   "updates": [
     {
-      "update_id": 1003,
+      "update_id": 3,
       "enabled": true,
       "release_id": "20261029",
-      "update_id_required": false,
-      "special": true,
+      "update_id_required": true,
+      "special": false,
       "description": {
         "title": "Aggiornamento ID 3",
         "display_message": "Aggiornamento disponibile.",
@@ -19,7 +19,7 @@
         "author": "CT"
       },
       "target": {
-        "serial_numbers": ["L3N26001"],
+        "serial_numbers": ["ALL"],
         "APE_models": ["ALL"],
         "customers": ["ALL"],
         "manufacturer": "CQsrl"
@@ -33,26 +33,18 @@
         {
         "source": "MYA8",
         "destination": "/home/c40/Video"
-        },
-        {
-        "source": "libRBShellARM64.so",
-        "destination": "/home/c40/Video/MYA8 Libs"
-        },
-        {
-        "source": "B_HOME.png",
-        "destination": "/home/c40/Video/MYA8 Resources"
         }
         ],
-        "deploy_instruction": "MIX"
+        "deploy_instruction": "GIT"
       },
       "date": "2026-12-15"
     },
     {
-      "update_id": 4,
+      "update_id": 1001,
       "enabled": true,
       "release_id": "20261029",
-      "special": false,
-      "update_id_required": true,
+      "special": true,
+      "update_id_required": false,
       "description": {
         "title": "Aggiornamento ID 4",
         "display_message": "Aggiornamento disponibile.",
@@ -62,23 +54,23 @@
         "author": "CT"
       },
       "target": {
-        "serial_numbers": ["ALL"],
+        "serial_numbers": ["L3N26001"],
         "APE_models": ["ALL"],
         "customers": ["ALL"],
         "manufacturer": "CQSRL"
       },
       "download": {
-        "folder": "20261029_4",
+        "folder": "20261029_1001",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261029_4",
+        "gd2_config": "/home/c40/Scaricati/20261029_1001",
         "deploy_mode": "replace",
         "extra_copies": [
           {
-            "source": "MYA8",
-            "destination": "/home/c40/Video/MYA8"
+            "source": "B_HOME",
+            "destination": "/home/c40/Video/MYA8 Resources"
           }
           ],
-        "deploy_instruction": ""
+        "deploy_instruction": "GIT"
       },
       "date": "2026-12-16"
     },
@@ -112,7 +104,7 @@
     } ,
     {
       "update_id": 5,
-      "enabled": true,
+      "enabled": false,
       "release_id": "20261029",
       "special": "true",
       "description": {
