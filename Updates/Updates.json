@@ -75,10 +75,10 @@
       "date": "2026-12-16"
     },
     {
-      "update_id": 1,
+      "update_id": 3,
       "enabled": true,
-      "release_id": "20261001",
-      "special": "true",
+      "release_id": "20261029",
+      "special": false,
       "description": {
         "title": "Aggiornamento ID 3",
         "display_message": "Aggiornamento disponibile.",
@@ -86,19 +86,27 @@
         "author": "CT"
       },
       "target": {
-        "serial_numbers": ["MY26001"],
+        "serial_numbers": ["ALL"],
         "APE_models": ["ALL"],
         "customers": ["ALL"],
         "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261001_1",
+        "folder": "20261029_3",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261001_1",
+        "gd2_config": "/home/c40/Scaricati/20261029_3",
         "deploy_mode": "replace",
-        "extra_copies": [],
-        "cod_controllo": "draftCT",
-        "deploy_instruction": "by CT"
+        "extra_copies": [
+          { 
+            "source": "B_HOME.png",
+            "destination": "/home/c40/Video/MYA8 Resources"
+          }, 
+          {
+            "source": "J_FACE0.png",
+            "destination": "/home/c40/Video/MYA8 Resources"
+          }
+        ],
+        "deploy_instruction": "GIT"
       },
       "date": "2026-11-05"
     } ,
