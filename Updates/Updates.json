@@ -46,7 +46,7 @@
       "special": true,
       "update_id_required": false,
       "description": {
-        "title": "Aggiornamento ID 4",
+        "title": "Aggiornamento ID special",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "display_message_fr": "bla bla",
@@ -64,15 +64,11 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261029_1002",
         "deploy_mode": "replace",
-        "extra_copies": [
-          {
-            "source": "MYA8",
-            "destination": "/home/c40/Video"
-          }
+        "extra_copies":[
           ],
-        "deploy_instruction": "GIT"
+        "deploy_instruction": "CT"
       },
-      "date": "2026-12-16"
+      "date": "2026-12-29"
     },
     {
       "update_id": 3,
