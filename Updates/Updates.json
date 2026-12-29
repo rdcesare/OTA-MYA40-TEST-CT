@@ -64,9 +64,12 @@
         "reboot_required": true,
         "gd2_config": "/home/c40/Scaricati/20261029_1002",
         "deploy_mode": "replace",
-        "extra_copies":[
+        "extra_copies":[{ 
+            "source": "B_HOME.png",
+            "destination": "/home/c40/Video/MYA8 Resources"
+          }
           ],
-        "deploy_instruction": "CT"
+        "deploy_instruction": "GIT"
       },
       "date": "2026-12-29"
     },
