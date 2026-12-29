@@ -2,7 +2,12 @@
   "install": [
     {
       "source": "MYA8",
-      "destination": "/home/c40/Video/MYA8"
+      "destination": "/home/c40/Video/MYA8",
+      "chmod":"755"
+    },
+        {
+      "source": "TEST",
+      "destination": "/home/c40/Desktop/TEST"
     }
     ]
   }
