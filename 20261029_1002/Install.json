@@ -4,14 +4,6 @@
       "source": "MYA8",
       "destination": "/home/c40/Video/MYA8",
       "chmod":"755"
-    },
-    {
-      "source": "B_HOME.png",
-      "destination": "/home/c40/Video/MYA8 Resources/B_HOME.png"
-    },
-    {
-      "source": "J_FACE0.png",
-      "destination": "/home/c40/Video/MYA8 Resources/J_FACE0.png"
     }
     ]
   }
