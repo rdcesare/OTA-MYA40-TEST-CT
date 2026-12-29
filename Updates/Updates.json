@@ -75,6 +75,7 @@
       "enabled": true,
       "release_id": "20261029",
       "special": false,
+      "update_id_required": false,
       "description": {
         "title": "Aggiornamento ID 3",
         "display_message": "Aggiornamento disponibile.",
@@ -107,12 +108,13 @@
       "date": "2026-11-05"
     } ,
     {
-      "update_id": 5,
-      "enabled": false,
+      "update_id": 4,
+      "enabled": true,
       "release_id": "20261029",
-      "special": "true",
+      "special": false,
+      "update_id_required": false,
       "description": {
-        "title": "Aggiornamento ID 5",
+        "title": "Aggiornamento ID 4",
         "display_message": "Aggiornamento disponibile.",
         "display_message_en": "New update",
         "display_message_fr": "bla bla",
@@ -126,21 +128,17 @@
         "manufacturer": "CQsrl"
       },
       "download": {
-        "folder": "20261029_5",
+        "folder": "20261029_4",
         "reboot_required": true,
-        "gd2_config": "/home/c40/Scaricati/20261029_5",
+        "gd2_config": "/home/c40/Scaricati/20261029_4",
         "deploy_mode": "replace",
         "extra_copies": [
          {
-        "source": "B_HOME.png",
-        "destination": "/home/c40/Video/MYA8 Resources"
-          }, 
-          {
-            "source": "MYA8",
-            "destination": "/home/c40/Video/MYA8"
+        "source": "Update.gif",
+        "destination": "/home/c40/Scaricati/GD_Release"
           }
         ],
-        "deploy_instruction": "MIX"
+        "deploy_instruction": "GIT"
        },
       "date": "2026-12-17"
     }
